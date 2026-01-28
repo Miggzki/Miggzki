@@ -19,7 +19,6 @@ I’m an engineer and networking nerd at heart, but my real passion is cybersecu
 | Clouid Infrastrucutre Management              |
 
 ## Tools
-[Provide tools and break them down into categories. Use ChatGPT to help create the link - Remove this afterwards]]
 
 ### Network
 <div>
