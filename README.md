@@ -1,34 +1,26 @@
-# Hello, I'm Miguel Angel Burciaga 
+# Hi, I'm Miguel Angel Burciaga
+
 <a href="https://www.linkedin.com/in/miguel-burciaga-0a8bab277/"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
-I am a recent graduate from San Jose State University obtainng a B.S. in Computer Network Systems Management with a concentration in Cybersecurity. I have a profound interest in Computer Networking and an ambition to help maintain networks/systems from unauthorized attacks and access.
+I'm a recent graduate of San Jose State University with a B.S. in Computer Network Systems Management, concentrating in Cybersecurity. I have a strong interest in computer networking and want to help protect networks and systems from unauthorized access and attacks.
 
-## Objective
+## What I'm looking for
 
-I’m an engineer and networking nerd at heart, but my real passion is cybersecurity. I’m currently looking to progress more into the field—ideally in a SOC or a pentesting role. I’m not just looking for a job title; I’m looking to apply what I know about infrastructure to help stay one step ahead of threat actors.
+I'm an engineer and networking nerd at heart, but my real passion is cybersecurity. I'm looking to grow further in the field, ideally in a SOC or penetration testing role. I want to use what I know about infrastructure to help stay one step ahead of threat actors.
 
 ## Skills
 
-| Skill                                         |
-|-----------------------------------------------|
-| SIEM Implementation and Log Analysis          |
-| Router and Switch Configuration 
-| Network Troubleshooting                       |
-| Risk Mitigation                               |
-| Vulnerability Analysis                        |
-| Clouid Infrastrucutre Management              |
+- SIEM implementation and log analysis
+- Router and switch configuration
+- Network troubleshooting
+- Risk mitigation
+- Vulnerability analysis
+- Cloud infrastructure management
 
 ## Tools
 
-### Network
-<div>
-    <img src="https://img.shields.io/badge/-Wireshark-1679A7?&style=for-the-badge&logo=Wireshark&logoColor=white" />
-</div>
-
-
-</div>
+<img src="https://img.shields.io/badge/-Wireshark-1679A7?&style=for-the-badge&logo=Wireshark&logoColor=white" />
 
 ## Certifications
-<div>
-<img src="https://img.shields.io/badge/-Security%2B-FF0000?&style=for-the-badge&logo=CompTIA&logoColor=white" /> (in progress)
-</div>
+
+<img src="https://img.shields.io/badge/-Security%2B-FF0000?&style=for-the-badge&logo=CompTIA&logoColor=white" /> In progress
