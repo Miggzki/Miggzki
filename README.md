@@ -19,8 +19,14 @@ I'm an engineer and networking nerd at heart, but my real passion is cybersecuri
 
 ## Tools
 
-<img src="https://img.shields.io/badge/-Wireshark-1679A7?&style=for-the-badge&logo=Wireshark&logoColor=white" />
+<img src="https://img.shields.io/badge/-Wireshark-1679A7?&style=for-the-badge&logo=Wireshark&logoColor=white" /> <img src="https://img.shields.io/badge/-Microsoft%20Azure-0078D4?&style=for-the-badge&logo=microsoftazure&logoColor=white" /> <img src="https://img.shields.io/badge/-Active%20Directory-0078D4?&style=for-the-badge&logo=windows&logoColor=white" /> <img src="https://img.shields.io/badge/-PowerShell-5391FE?&style=for-the-badge&logo=powershell&logoColor=white" /> <img src="https://img.shields.io/badge/-Jira%20Service%20Management-0052CC?&style=for-the-badge&logo=jira&logoColor=white" /> <img src="https://img.shields.io/badge/-Cisco%20IOS-1BA0D7?&style=for-the-badge&logo=cisco&logoColor=white" />
+
+## Projects
+
+- **[Azure Active Directory Help Desk Lab](https://github.com/Miggzki/azure-ad-helpdesk-lab)**: a Windows Server 2022 domain in Azure with Active Directory, DNS, a domain-joined Windows 11 client, and help desk tickets worked in Jira Service Management
 
 ## Certifications
 
-<img src="https://img.shields.io/badge/-Security%2B-FF0000?&style=for-the-badge&logo=CompTIA&logoColor=white" /> Certified
+<img src="https://img.shields.io/badge/-CompTIA%20Security%2B-C8202F?&style=for-the-badge&logo=CompTIA&logoColor=white" /><br>
+<img src="https://img.shields.io/badge/-Cisco%20CCST%20Networking-1BA0D7?&style=for-the-badge&logo=cisco&logoColor=white" /><br>
+<img src="https://img.shields.io/badge/-Fortinet%20Certified%20Associate%20in%20Cybersecurity-EE3124?&style=for-the-badge&logo=fortinet&logoColor=white" />
